@@ -43,7 +43,7 @@ No default user is seeded. Users must **register themselves** at `/register`. Af
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/Prince000101/spiceroot-store.git
+git clone https://github.com/princewithwifi/spiceroot-store.git
 cd spiceroot-store
 
 # Backend
